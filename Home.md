@@ -253,7 +253,10 @@ player_use_skill_heal(0)
 PK	request_pk()
 觀戰	request_pk_ob()
 交換名片	request_exchangecard()
-交易	request_trade	<string, int>
+交易	request_trade()
+```
+
+交易說明
 ```
 request_trade("trade(TradeName=XXX,Items={name:[魔石(12G),水的水晶碎片],count:[3,-1]},Pets=[0,1],Gold=10000)")
 ```
@@ -271,21 +274,53 @@ print("hello")
 ##	取得是否為迷宮	get_map_ismaze	<bool>
 ##	取得地圖NPC資訊	get_map_npc_info	<string, List<string>>
 ##	取得對話視窗數量	get_dialog_count	<int>
-```
-code
-```
+##	取得伺服器ID	get_server_id	<int>
+##	取得分流	get_server_channel	<int>
+##	取得延遲最低的分流	get_fastest_server_channel	<int, int>
+##	取得買物最大值	get_buyitem_maxcount	<int>
+##	取得當前交易對象	get_current_trade_target	<string>
+##	取得玩家登入狀態	get_status_player_login	<bool>
+##	取得玩家連線狀態	get_status_player_connect	<bool>
+##	取得UI轉場值	get_status_ui_transition	<int>
+##	取得對話框ID	get_status_npc_dialog	<int>
+##	取得對話框按鈕ID	get_status_npc_dialog_button	<int>
+##	取得帳號	get_player_account	<string>
+##	取得密碼	get_player_password	<string>
+##	取得職業	get_player_job	<string>
+##	取得等級	get_player_level	<int>
+##	取得金幣	get_player_gold	<int>
+##	取得傷勢	get_player_health	<int>
+##	取得魂數	get_player_souls	<int>
+##	取得角色面向位置	get_player_face	<int>
+##	取得角色浮點座標	get_player_pos_float	<float[]>
+##	取得角色整數座標	get_player_pos	<string>
+##	取得角色名稱	get_player_name	<string>
+##	取得當前生命	get_player_hp	<int>
+##	取得當前魔力	get_player_mp	<int>
+##	取得是否為隊長	get_player_is_leader	<bool>
+##	取得是否有隊伍	get_player_in_team	<bool>
+##	取得是否在戰鬥	get_player_in_battle	<bool>
+##	取得左手武器名稱	get_player_weapon_left_name	<string>
+##	取得右手武器名稱	get_player_weapon_right_name	<string>
+##	取得左手武器耐久	get_player_weapon_left_durability	<string>
+##	取得右手武器耐久	get_player_weapon_right_durability	<string>
+##	取得水晶名稱	get_player_crystal_name	<string>
+##	取得水晶耐久	get_player_crystal_durability	<string>
+##	取得當前空位	get_item_empty_index	<int>
+##	取得角色剩餘升級餘額	get_player_points_remain	<int>
+##	取得寵物剩餘升級餘額	get_pet_points_remain	<int>
+##	取得隊伍人數	get_team_count	<int>
+##	取得戰鬥回合數	get_battle_rounds	<int>
+##	取得對話數量	get_message_count	<int>
+##	取得寵物技能資訊	get_pet_skill_info	<List<string>>
+##	取得所有對話	get_full_message_content	<List<string>>
+##	取得腳本狀態	get_scriptstatus	<int>
 
 ***
 ##	取得地圖掉落物資訊	get_map_item_info	<string, List<string>>
 ```
 code
 ```
-
-***
-```
-code
-```
-
 ***
 ##	取得對話文字	get_dialog_content	<int, List<string>>
 ```
@@ -299,145 +334,9 @@ code
 ```
 
 ***
-##	取得伺服器ID	get_server_id	<int>
-```
-code
-```
 
-***
-##	取得分流	get_server_channel	<int>
-```
-code
-```
-
-***
-##	取得延遲最低的分流	get_fastest_server_channel	<int, int>
-```
-code
-```
-
-***
-##	取得買物最大值	get_buyitem_maxcount	<int>
-```
-code
-```
-
-***
-##	取得當前交易對象	get_current_trade_target	<string>
-```
-code
-```
-
-***
 ##	取得對象面對的位置	get_pos_from_face	<int[], int, int[]>
-```
-code
-```
 
-***
-##	取得玩家登入狀態	get_status_player_login	<bool>
-```
-code
-```
-
-***
-##	取得玩家連線狀態	get_status_player_connect	<bool>
-```
-code
-```
-
-***
-##	取得UI轉場值	get_status_ui_transition	<int>
-```
-code
-```
-
-***
-##	取得對話框ID	get_status_npc_dialog	<int>
-```
-code
-```
-
-***
-##	取得對話框按鈕ID	get_status_npc_dialog_button	<int>
-```
-code
-```
-
-***
-##	取得帳號	get_player_account	<string>
-```
-code
-```
-
-***
-##	取得密碼	get_player_password	<string>
-```
-code
-```
-
-***
-##	取得職業	get_player_job	<string>
-```
-code
-```
-
-***
-##	取得等級	get_player_level	<int>
-```
-code
-```
-
-***
-##	取得金幣	get_player_gold	<int>
-```
-code
-```
-
-***
-##	取得傷勢	get_player_health	<int>
-```
-code
-```
-
-***
-##	取得魂數	get_player_souls	<int>
-```
-code
-```
-
-***
-##	取得角色面向位置	get_player_face	<int>
-```
-code
-```
-
-***
-##	取得角色浮點座標	get_player_pos_float	<float[]>
-```
-code
-```
-
-***
-##	取得角色整數座標	get_player_pos	<string>
-```
-code
-```
-
-***
-##	取得角色名稱	get_player_name	<string>
-```
-code
-```
-
-***
-##	取得當前生命	get_player_hp	<int>
-```
-code
-```
-
-***
-##	取得當前魔力	get_player_mp	<int>
 ```
 code
 ```
@@ -461,60 +360,7 @@ code
 ```
 
 ***
-##	取得是否為隊長	get_player_is_leader	<bool>
-```
-code
-```
 
-***
-##	取得是否有隊伍	get_player_in_team	<bool>
-```
-code
-```
-
-***
-##	取得是否在戰鬥	get_player_in_battle	<bool>
-```
-code
-```
-
-***
-##	取得左手武器名稱	get_player_weapon_left_name	<string>
-```
-code
-```
-
-***
-##	取得右手武器名稱	get_player_weapon_right_name	<string>
-```
-code
-```
-
-***
-##	取得左手武器耐久	get_player_weapon_left_durability	<string>
-```
-code
-```
-
-***
-##	取得右手武器耐久	get_player_weapon_right_durability	<string>
-```
-code
-```
-
-***
-##	取得水晶名稱	get_player_crystal_name	<string>
-```
-code
-```
-
-***
-##	取得水晶耐久	get_player_crystal_durability	<string>
-```
-code
-```
-
-***
 ##	取得物品是否存在	get_item_exist	<string, bool>
 ```
 code
@@ -545,36 +391,6 @@ code
 ```
 
 ***
-##	取得當前空位	get_item_empty_index	<int>
-```
-code
-```
-
-***
-##	取得角色剩餘升級餘額	get_player_points_remain	<int>
-```
-code
-```
-
-***
-##	取得寵物技能資訊	get_pet_skill_info	<List<string>>
-```
-code
-```
-
-***
-##	取得寵物剩餘升級餘額	get_pet_points_remain	<int>
-```
-code
-```
-
-***
-##	取得隊伍人數	get_team_count	<int>
-```
-code
-```
-
-***
 ##	取得隊伍資訊	get_team_info	<int, string, string>
 ```
 code
@@ -587,12 +403,6 @@ code
 ```
 
 ***
-##	取得戰鬥回合數	get_battle_rounds	<int>
-```
-code
-```
-
-***
 ##	取得附近物件列表	get_nearby_players	<int, List<string>>
 ```
 code
@@ -600,24 +410,6 @@ code
 
 ***
 ##	取得附近物件數	get_nearby_objects	<int>
-```
-code
-```
-
-***
-##	取得對話數量	get_message_count	<int>
-```
-code
-```
-
-***
-##	取得所有對話	get_full_message_content	<List<string>>
-```
-code
-```
-
-***
-##	取得腳本狀態	get_scriptstatus	<int>
 ```
 code
 ```
