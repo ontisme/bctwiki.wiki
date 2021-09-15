@@ -135,7 +135,7 @@ bank_output("壽喜鍋")
 
 ***
 ###	攤販購買	vendor_buy	<string 商品名稱, string 價格範圍, string 需求, int>
-搭配 vendor_view 開啟攤販介面後，再使用此指令購買物品，且不會關閉視窗，走路會自動關閉，否則自行調用 close_dialog()
+搭配 vendor_view 開啟攤販介面後，再使用此指令購買物品，且不會關閉視窗，走路會自動關閉，否則自行調用 closedialog()
 ```
 vendor_buy("高級帽子", "2999~7777", "防禦:30~100")
 vendor_buy("骨衣", "2999~7777", "防禦:95~150|攻擊:0-10")
