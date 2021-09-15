@@ -163,146 +163,114 @@ player_move(100,100)
 ***
 ##	玩家轉向、玩家對話	player_turnto	<string 方向, int>
 ```
-player_turnto("↖") player_turnto("0")
-player_turnto("↖") player_turnto("0")
-player_turnto("↖") player_turnto("0")
-player_turnto("↖") player_turnto("0")
+player_turnto("↖") player_turnto("0") player_turnto(0)
+player_turnto("↑") player_turnto("1") player_turnto(1)
+player_turnto("↗") player_turnto("2") player_turnto(2)
+player_turnto("→") player_turnto("3") player_turnto(3)
+player_turnto("↘") player_turnto("4") player_turnto(4)
+player_turnto("↓") player_turnto("5") player_turnto(5)
+player_turnto("↙") player_turnto("6") player_turnto(6)
+player_turnto("←") player_turnto("7") player_turnto(7)
 ```
 
 ***
-##	玩家隨機範圍移動	player_randommove	<int[], int>
+##	玩家隨機範圍移動	player_randommove	<int[] 原始座標, int>
 ```
-code
+player_randommove({100,100})
+
+-- 可使用如下
+練功座標 = get_player_pos_float()
+player_randommove({ 練功座標[0], 練功座標[1] })
+
 ```
 
 ***
 ##	自動走迷宮	player_mazemove	<int, int, int>
 ```
-code
+未完成
 ```
 
 ***
-##	前往NPC位置	player_findnpcmove	<string, int>
+##	前往NPC位置	player_findnpcmove	<string NPC名稱, int>
 ```
-code
+player_findnpcmove("雜貨商阿剛")
 ```
 
 ***
 ##	修復走路	player_fixmove	<int>
 ```
-code
+player_fixmove()
 ```
 
 ***
 ##	登回城	player_logback	<int>
 ```
-code
+player_logback()
 ```
 
 ***
 ##	登出伺服器	player_logout	<int>
 ```
-code
+player_logout()
 ```
 
 ***
 ##	登出伺服器	player_disconnect	<int>
 ```
-code
+player_disconnect()
 ```
 
 ***
-##	說話	player_say	<string, int>
+##	說話	player_say	<string 內容, int>
 ```
-code
-```
-
-***
-##	丟棄物品	player_dropitem	<string, int>
-```
-code
+player_say("123")
 ```
 
 ***
-##	使用技能	player_use_skill	<int, int, int>
+##	丟棄物品	player_dropitem	<string 丟棄內容, int>
 ```
-code
-```
-
-***
-##	使用治療	player_use_skill_heal	<int, int>
-```
-code
+set_dropitem_list("紙人娃娃,綠頭盔,卡片,藍色血液") --自動丟棄物品
 ```
 
 ***
-##	組隊	request_jointeam	<int>
+##	使用技能	player_use_skill	<int 技能位置, int 技能等級, int>
 ```
-code
-```
-
-***
-##	離隊	request_leaveteam	<int>
-```
-code
+player_use_skill(0, 0)
 ```
 
 ***
-##	PK	request_pk	<int>
+##	使用治療	player_use_skill_heal	<int 對象, int>
+需要手動開啟面板過一次
 ```
-code
-```
-
-***
-##	觀戰	request_pk_ob	<int>
-```
-code
+player_use_skill_heal(0)
 ```
 
 ***
-##	交換名片	request_exchangecard	<int>
+##	請求類	<int>
 ```
-code
+組隊	request_jointeam()
+離隊	request_leaveteam()
+PK	request_pk()
+觀戰	request_pk_ob()
+交換名片	request_exchangecard()
+交易	request_trade	<string, int>
+```
+request_trade("trade(TradeName=XXX,Items={name:[魔石(12G),水的水晶碎片],count:[3,-1]},Pets=[0,1],Gold=10000)")
 ```
 
 ***
-##	交易	request_trade	<string, int>
+##	輸出LOG	print	<string 內容, int>
 ```
-code
-```
-
-***
-##	輸出LOG	print	<string, int>
-```
-code
+print("hello")
 ```
 
 ***
 ##	取得地圖名稱	get_map_name	<string>
-```
-code
-```
-
-***
 ##	取得地圖DAT編號	get_map_id	<string>
-```
-code
-```
-
-***
 ##	取得地圖DAT檔位置	get_map_id_path	<string>
-```
-code
-```
-
-***
 ##	取得是否為迷宮	get_map_ismaze	<bool>
-```
-code
-```
-
-***
 ##	取得地圖NPC資訊	get_map_npc_info	<string, List<string>>
+##	取得對話視窗數量	get_dialog_count	<int>
 ```
 code
 ```
@@ -314,7 +282,6 @@ code
 ```
 
 ***
-##	取得對話視窗數量	get_dialog_count	<int>
 ```
 code
 ```
@@ -758,9 +725,15 @@ code
 ```
 
 ***
-##	設定寵物戰鬥待命	set_pet_status	<int, int, int>
+##	設定寵物戰鬥待命	set_pet_status	<int 寵物位置, int 狀態, int>
+
+狀態說明
 ```
-code
+00 取消狀態 01 待命 02 戰鬥 03 展示
+```
+
+```
+set_pet_status(0,2) -- 設定位置0寵物為戰鬥 
 ```
 
 ***
@@ -824,15 +797,15 @@ code
 ```
 
 ***
-##	角色升級自動配點	set_player_auto_upgrade	<bool,string, int>
+##	角色升級自動配點	set_player_auto_upgrade	<bool 是否自動配點,string 配點陣列, int>
 ```
-code
+set_player_auto_upgrade(true, "1,2,0,1,0") -- 人物配點
 ```
 
 ***
-##	寵物升級自動配點	set_pet_auto_upgrade	<bool, string, int>
+##	寵物升級自動配點	set_pet_auto_upgrade	<bool 是否自動配點, string 配點陣列, int>
 ```
-code
+set_pet_auto_upgrade(true, "0,1,0,0,0") -- 寵物配點
 ```
 
 ***
