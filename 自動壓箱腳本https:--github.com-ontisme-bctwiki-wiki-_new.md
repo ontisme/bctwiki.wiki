@@ -1,3 +1,4 @@
+```
 採集物 = "麻"
 
 count = 80
@@ -35,3 +36,5 @@ while true do
     end
 
 end
+
+```
