@@ -23,7 +23,7 @@ remote(-2, "player_turnto('↗')")
 remote(0, "player_turnto('↗')")
 remote("-1", "player_turnto('↗')")
 remote("-2", "player_logback()")
-remote("Kauto", "player_logback()")
+remote("Xauto", "player_logback()")
 ```
 ###	腳本延遲	delay	<int 延遲, int>
 ```
