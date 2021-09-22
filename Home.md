@@ -314,6 +314,8 @@ print("hello")
 ###	取得對話數量	get_message_count	<int>
 ###	取得寵物技能資訊	get_pet_skill_info	<List<string>>
 ###	取得所有對話	get_full_message_content	<List<string>>
+###	取得遊戲時間類型	get_gametime_type <string>
+###	取得晝夜轉換剩餘時間	get_gametime_left <int>
 ###	取得腳本狀態	get_scriptstatus	<int>
 
 ***
