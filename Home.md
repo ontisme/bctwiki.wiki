@@ -86,13 +86,15 @@ npc_submithunt()
 ***
 ###	NPC對話按鈕	npc_clickbutton	<string 按鈕名稱,bool 是否用CALL  int>
 ```
-npc_clickbutton("是")
-npc_clickbutton("否")
-npc_clickbutton("確定")
-npc_clickbutton("取消")
-npc_clickbutton("下一步")
-npc_clickbutton("左確定")
-npc_clickbutton("右取消")
+npc_clickbutton("是",true)
+npc_clickbutton("否",true)
+npc_clickbutton("確定",true)
+npc_clickbutton("取消",true)
+npc_clickbutton("下一步",true)
+npc_clickbutton("左確定") //不支援CALL
+npc_clickbutton("右取消") //不支援CALL
+
+部分場景CALL了不會進下一頁，自行測試再調用
 ```
 
 ***
