@@ -235,6 +235,11 @@ set_dropitem_list("紙人娃娃,綠頭盔,卡片,藍色血液") --自動丟棄�
 ```
 
 ***
+###	寵物郵件	send_petmail<int 道具位置, string 收件人,int>
+```
+send_petmail(0,"齊天聖")
+```
+***
 ###	使用技能	player_use_skill	<int 技能位置, int 技能等級, int>
 ```
 player_use_skill(0, 0)
