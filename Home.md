@@ -84,7 +84,7 @@ npc_submithunt()
 ```
 
 ***
-###	NPC對話按鈕	npc_clickbutton	<string 按鈕名稱, int>
+###	NPC對話按鈕	npc_clickbutton	<string 按鈕名稱,bool 是否用CALL  int>
 ```
 npc_clickbutton("是")
 npc_clickbutton("否")
